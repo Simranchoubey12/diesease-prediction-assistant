@@ -1,0 +1,647 @@
+{
+  "Fungal infection": {
+    "description": "A fungal infection is caused by fungi affecting the skin, nails, or other body parts.",
+    "causes": "Warm and humid environments, poor hygiene, weakened immune system, contact with infected surfaces.",
+    "common_symptoms": [
+      "Skin rash",
+      "Itching",
+      "Redness",
+      "Peeling skin"
+    ],
+    "precautions": [
+      "Maintain good personal hygiene",
+      "Keep affected area dry",
+      "Avoid sharing towels or clothes",
+      "Use prescribed antifungal medication"
+    ],
+    "diet": [
+      "Eat yogurt with probiotics",
+      "Consume fresh vegetables",
+      "Limit sugary foods",
+      "Drink plenty of water"
+    ],
+    "recovery_tips": [
+      "Complete the prescribed treatment",
+      "Wear clean, breathable clothing",
+      "Keep skin dry"
+    ],
+    "recommended_specialist": "Dermatologist",
+    "general_medicines": [
+      "Topical antifungal creams (as prescribed)",
+      "Oral antifungal medicines (if prescribed)"
+    ]
+  },
+
+  "Allergy": {
+    "description": "An allergy is an immune system reaction to substances that are usually harmless.",
+    "causes": "Dust, pollen, food, insect stings, pet dander, medications.",
+    "common_symptoms": [
+      "Sneezing",
+      "Runny nose",
+      "Skin rash",
+      "Itchy eyes"
+    ],
+    "precautions": [
+      "Avoid known allergens",
+      "Keep surroundings clean",
+      "Wear a mask in dusty environments",
+      "Follow doctor's advice"
+    ],
+    "diet": [
+      "Fresh fruits",
+      "Green vegetables",
+      "Plenty of water"
+    ],
+    "recovery_tips": [
+      "Take prescribed allergy medications",
+      "Avoid allergy triggers",
+      "Monitor symptoms"
+    ],
+    "recommended_specialist": "Allergist",
+    "general_medicines": [
+      "Antihistamines (as prescribed)",
+      "Nasal sprays (if recommended)"
+    ]
+  },
+
+  "GERD": {
+    "description": "Gastroesophageal Reflux Disease is a digestive disorder where stomach acid frequently flows back into the esophagus.",
+    "causes": "Obesity, overeating, spicy food, smoking, weakened lower esophageal sphincter.",
+    "common_symptoms": [
+      "Heartburn",
+      "Chest discomfort",
+      "Acid reflux",
+      "Difficulty swallowing"
+    ],
+    "precautions": [
+      "Eat smaller meals",
+      "Avoid spicy and oily food",
+      "Do not lie down immediately after eating",
+      "Maintain healthy weight"
+    ],
+    "diet": [
+      "Oatmeal",
+      "Bananas",
+      "Leafy vegetables",
+      "Low-fat dairy"
+    ],
+    "recovery_tips": [
+      "Sleep with head elevated",
+      "Avoid smoking",
+      "Reduce caffeine intake"
+    ],
+    "recommended_specialist": "Gastroenterologist",
+    "general_medicines": [
+      "Antacids (as prescribed)",
+      "Proton pump inhibitors (under medical supervision)"
+    ]
+  },
+
+  "Chronic cholestasis": {
+    "description": "A condition in which the flow of bile from the liver is reduced or blocked.",
+    "causes": "Liver disease, gallstones, bile duct disorders.",
+    "common_symptoms": [
+      "Itching",
+      "Yellow skin",
+      "Dark urine",
+      "Fatigue"
+    ],
+    "precautions": [
+      "Avoid alcohol",
+      "Follow prescribed medications",
+      "Regular liver checkups",
+      "Eat a balanced diet"
+    ],
+    "diet": [
+      "High-fiber foods",
+      "Fresh fruits",
+      "Vegetables",
+      "Healthy fats in moderation"
+    ],
+    "recovery_tips": [
+      "Stay hydrated",
+      "Follow liver-friendly diet",
+      "Attend follow-up appointments"
+    ],
+    "recommended_specialist": "Hepatologist",
+    "general_medicines": [
+      "Bile acid medications (if prescribed)",
+      "Vitamin supplements (if recommended)"
+    ]
+  },
+
+  "Drug Reaction": {
+    "description": "An unwanted or harmful response to a medication.",
+    "causes": "Medication allergy, overdose, drug interactions.",
+    "common_symptoms": [
+      "Skin rash",
+      "Swelling",
+      "Itching",
+      "Difficulty breathing"
+    ],
+    "precautions": [
+      "Stop the medication only after consulting a doctor",
+      "Inform healthcare providers about allergies",
+      "Avoid self-medication",
+      "Carry allergy information if severe"
+    ],
+    "diet": [
+      "Light meals",
+      "Plenty of water",
+      "Fresh fruits"
+    ],
+    "recovery_tips": [
+      "Seek medical attention promptly",
+      "Monitor symptoms closely",
+      "Avoid the offending medication"
+    ],
+    "recommended_specialist": "General Physician / Allergist",
+    "general_medicines": [
+      "Antihistamines (if prescribed)",
+      "Emergency treatment for severe reactions"
+    ]
+  },
+
+  "Peptic ulcer disease": {
+    "description": "Open sores that develop on the lining of the stomach or upper small intestine.",
+    "causes": "Helicobacter pylori infection, long-term NSAID use, smoking.",
+    "common_symptoms": [
+      "Burning stomach pain",
+      "Bloating",
+      "Nausea",
+      "Heartburn"
+    ],
+    "precautions": [
+      "Avoid spicy food",
+      "Avoid smoking",
+      "Take medicines as prescribed",
+      "Limit alcohol"
+    ],
+    "diet": [
+      "Bananas",
+      "Oatmeal",
+      "Boiled vegetables",
+      "Low-fat dairy"
+    ],
+    "recovery_tips": [
+      "Eat small frequent meals",
+      "Reduce stress",
+      "Complete treatment course"
+    ],
+    "recommended_specialist": "Gastroenterologist",
+    "general_medicines": [
+      "Acid-reducing medications (as prescribed)",
+      "Antibiotics if H. pylori is confirmed"
+    ]
+  },
+
+  "AIDS": {
+    "description": "Acquired Immunodeficiency Syndrome is the advanced stage of HIV infection that weakens the immune system.",
+    "causes": "Human Immunodeficiency Virus (HIV).",
+    "common_symptoms": [
+      "Weight loss",
+      "Persistent fever",
+      "Night sweats",
+      "Frequent infections"
+    ],
+    "precautions": [
+      "Take antiretroviral therapy exactly as prescribed",
+      "Practice safe sex",
+      "Do not share needles",
+      "Attend regular medical follow-ups"
+    ],
+    "diet": [
+      "High-protein foods",
+      "Fresh fruits",
+      "Vegetables",
+      "Whole grains"
+    ],
+    "recovery_tips": [
+      "Maintain medication adherence",
+      "Exercise regularly",
+      "Get adequate sleep"
+    ],
+    "recommended_specialist": "Infectious Disease Specialist",
+    "general_medicines": [
+      "Antiretroviral therapy (ART) prescribed by a specialist"
+    ]
+  },
+
+  "Diabetes": {
+    "description": "A chronic condition in which the body cannot properly regulate blood sugar levels.",
+    "causes": "Insulin deficiency, insulin resistance, genetics, obesity.",
+    "common_symptoms": [
+      "Frequent urination",
+      "Excessive thirst",
+      "Fatigue",
+      "Blurred vision"
+    ],
+    "precautions": [
+      "Monitor blood sugar regularly",
+      "Exercise consistently",
+      "Take medications as prescribed",
+      "Maintain healthy weight"
+    ],
+    "diet": [
+      "Whole grains",
+      "Leafy vegetables",
+      "Lean proteins",
+      "Low-sugar fruits"
+    ],
+    "recovery_tips": [
+      "Stay physically active",
+      "Follow a diabetic meal plan",
+      "Attend regular health checkups"
+    ],
+    "recommended_specialist": "Endocrinologist",
+    "general_medicines": [
+      "Oral antidiabetic medicines (as prescribed)",
+      "Insulin therapy (if prescribed)"
+    ]
+  },
+
+  "Gastroenteritis": {
+    "description": "Inflammation of the stomach and intestines, commonly caused by viral or bacterial infections.",
+    "causes": "Viruses, bacteria, contaminated food or water.",
+    "common_symptoms": [
+      "Diarrhea",
+      "Vomiting",
+      "Stomach cramps",
+      "Fever"
+    ],
+    "precautions": [
+      "Drink plenty of fluids",
+      "Wash hands frequently",
+      "Avoid contaminated food",
+      "Rest adequately"
+    ],
+    "diet": [
+      "ORS",
+      "Bananas",
+      "Rice",
+      "Toast"
+    ],
+    "recovery_tips": [
+      "Prevent dehydration",
+      "Resume normal diet gradually",
+      "Seek medical attention if symptoms are severe"
+    ],
+    "recommended_specialist": "General Physician",
+    "general_medicines": [
+      "Oral rehydration solution (ORS)",
+      "Medicines prescribed based on the cause"
+    ]
+  },
+
+  "Bronchial Asthma": {
+    "description": "A chronic disease that causes inflammation and narrowing of the airways.",
+    "causes": "Allergens, pollution, respiratory infections, exercise, genetics.",
+    "common_symptoms": [
+      "Shortness of breath",
+      "Wheezing",
+      "Chest tightness",
+      "Persistent cough"
+    ],
+    "precautions": [
+      "Avoid known triggers",
+      "Carry prescribed inhaler",
+      "Exercise as advised",
+      "Avoid smoking"
+    ],
+    "diet": [
+      "Fresh fruits",
+      "Vegetables",
+      "Omega-3 rich foods",
+      "Plenty of water"
+    ],
+    "recovery_tips": [
+      "Follow asthma action plan",
+      "Use inhalers correctly",
+      "Attend regular checkups"
+    ],
+    "recommended_specialist": "Pulmonologist",
+    "general_medicines": [
+      "Bronchodilator inhalers (as prescribed)",
+      "Inhaled corticosteroids (if prescribed)"
+    ]
+  },
+  "Hypertension": {
+    "description": "Hypertension, or high blood pressure, is a condition where the force of blood against artery walls remains consistently high.",
+    "causes": "Genetics, obesity, excessive salt intake, lack of exercise, stress, smoking.",
+    "common_symptoms": [
+      "Headache",
+      "Dizziness",
+      "Blurred vision",
+      "Chest pain"
+    ],
+    "precautions": [
+      "Reduce salt intake",
+      "Exercise regularly",
+      "Monitor blood pressure",
+      "Take medications as prescribed"
+    ],
+    "diet": [
+      "Fruits",
+      "Leafy vegetables",
+      "Whole grains",
+      "Low-fat dairy"
+    ],
+    "recovery_tips": [
+      "Maintain healthy weight",
+      "Reduce stress",
+      "Avoid smoking and alcohol"
+    ],
+    "recommended_specialist": "Cardiologist",
+    "general_medicines": [
+      "Antihypertensive medications (as prescribed)"
+    ]
+  },
+
+  "Migraine": {
+    "description": "Migraine is a neurological disorder characterized by recurring severe headaches, often accompanied by nausea and sensitivity to light.",
+    "causes": "Stress, hormonal changes, sleep disturbances, certain foods, genetics.",
+    "common_symptoms": [
+      "Severe headache",
+      "Nausea",
+      "Sensitivity to light",
+      "Sensitivity to sound"
+    ],
+    "precautions": [
+      "Avoid known triggers",
+      "Maintain regular sleep schedule",
+      "Stay hydrated",
+      "Manage stress"
+    ],
+    "diet": [
+      "Fresh fruits",
+      "Whole grains",
+      "Water",
+      "Magnesium-rich foods"
+    ],
+    "recovery_tips": [
+      "Rest in a dark room",
+      "Apply a cold compress",
+      "Take prescribed medication"
+    ],
+    "recommended_specialist": "Neurologist",
+    "general_medicines": [
+      "Pain relievers (as prescribed)",
+      "Migraine-specific medications"
+    ]
+  },
+
+  "Cervical spondylosis": {
+    "description": "Age-related wear and tear affecting the cervical spine in the neck.",
+    "causes": "Aging, poor posture, repetitive neck movements.",
+    "common_symptoms": [
+      "Neck pain",
+      "Shoulder pain",
+      "Stiffness",
+      "Headache"
+    ],
+    "precautions": [
+      "Maintain good posture",
+      "Perform neck exercises",
+      "Avoid prolonged screen time",
+      "Use ergonomic furniture"
+    ],
+    "diet": [
+      "Calcium-rich foods",
+      "Vitamin D",
+      "Protein-rich foods"
+    ],
+    "recovery_tips": [
+      "Attend physiotherapy if advised",
+      "Stretch regularly",
+      "Avoid sudden neck movements"
+    ],
+    "recommended_specialist": "Orthopedic Surgeon",
+    "general_medicines": [
+      "Pain relievers (as prescribed)",
+      "Muscle relaxants (if prescribed)"
+    ]
+  },
+
+  "Paralysis (brain hemorrhage)": {
+    "description": "Loss of muscle function resulting from bleeding in the brain.",
+    "causes": "Stroke, uncontrolled hypertension, trauma.",
+    "common_symptoms": [
+      "Weakness on one side",
+      "Difficulty speaking",
+      "Loss of balance",
+      "Facial drooping"
+    ],
+    "precautions": [
+      "Control blood pressure",
+      "Attend rehabilitation",
+      "Take prescribed medications",
+      "Seek emergency care immediately"
+    ],
+    "diet": [
+      "Low-salt foods",
+      "Fruits",
+      "Vegetables",
+      "Lean protein"
+    ],
+    "recovery_tips": [
+      "Regular physiotherapy",
+      "Speech therapy if needed",
+      "Follow medical advice"
+    ],
+    "recommended_specialist": "Neurologist",
+    "general_medicines": [
+      "Stroke management medications prescribed by a specialist"
+    ]
+  },
+
+  "Jaundice": {
+    "description": "A condition that causes yellowing of the skin and eyes due to excess bilirubin.",
+    "causes": "Liver disease, hepatitis, gallstones.",
+    "common_symptoms": [
+      "Yellow skin",
+      "Yellow eyes",
+      "Dark urine",
+      "Fatigue"
+    ],
+    "precautions": [
+      "Avoid alcohol",
+      "Stay hydrated",
+      "Follow prescribed treatment",
+      "Get adequate rest"
+    ],
+    "diet": [
+      "Fresh fruits",
+      "Vegetables",
+      "Coconut water",
+      "Light meals"
+    ],
+    "recovery_tips": [
+      "Protect liver health",
+      "Attend follow-up appointments",
+      "Avoid fatty foods"
+    ],
+    "recommended_specialist": "Hepatologist",
+    "general_medicines": [
+      "Treatment depends on the underlying cause"
+    ]
+  },
+
+  "Malaria": {
+    "description": "A mosquito-borne disease caused by Plasmodium parasites.",
+    "causes": "Bite from an infected Anopheles mosquito.",
+    "common_symptoms": [
+      "High fever",
+      "Chills",
+      "Sweating",
+      "Headache"
+    ],
+    "precautions": [
+      "Use mosquito nets",
+      "Apply mosquito repellent",
+      "Wear full-sleeved clothing",
+      "Seek prompt treatment"
+    ],
+    "diet": [
+      "Plenty of fluids",
+      "Fresh fruits",
+      "Protein-rich foods",
+      "Light meals"
+    ],
+    "recovery_tips": [
+      "Complete prescribed medication",
+      "Rest adequately",
+      "Stay hydrated"
+    ],
+    "recommended_specialist": "Infectious Disease Specialist",
+    "general_medicines": [
+      "Antimalarial medications prescribed by a doctor"
+    ]
+  },
+
+  "Chicken pox": {
+    "description": "A highly contagious viral infection causing itchy blisters and fever.",
+    "causes": "Varicella-zoster virus.",
+    "common_symptoms": [
+      "Blister-like rash",
+      "Fever",
+      "Fatigue",
+      "Itching"
+    ],
+    "precautions": [
+      "Avoid scratching",
+      "Stay isolated until recovery",
+      "Maintain hygiene",
+      "Drink plenty of fluids"
+    ],
+    "diet": [
+      "Soft foods",
+      "Fresh fruits",
+      "Soup",
+      "Water"
+    ],
+    "recovery_tips": [
+      "Get adequate rest",
+      "Keep skin clean",
+      "Follow doctor's advice"
+    ],
+    "recommended_specialist": "General Physician",
+    "general_medicines": [
+      "Symptom-relief medications as prescribed"
+    ]
+  },
+
+  "Dengue": {
+    "description": "A mosquito-borne viral infection that causes high fever and severe body pain.",
+    "causes": "Bite from an infected Aedes mosquito.",
+    "common_symptoms": [
+      "High fever",
+      "Severe headache",
+      "Joint pain",
+      "Skin rash"
+    ],
+    "precautions": [
+      "Avoid mosquito bites",
+      "Stay hydrated",
+      "Monitor platelet count",
+      "Seek medical care promptly"
+    ],
+    "diet": [
+      "ORS",
+      "Coconut water",
+      "Papaya leaf extract only if advised by a doctor",
+      "Fresh fruits"
+    ],
+    "recovery_tips": [
+      "Rest adequately",
+      "Drink plenty of fluids",
+      "Follow doctor's instructions"
+    ],
+    "recommended_specialist": "General Physician / Infectious Disease Specialist",
+    "general_medicines": [
+      "Supportive treatment prescribed by a doctor"
+    ]
+  },
+
+  "Typhoid": {
+    "description": "A bacterial infection caused by Salmonella Typhi.",
+    "causes": "Contaminated food and water.",
+    "common_symptoms": [
+      "High fever",
+      "Abdominal pain",
+      "Weakness",
+      "Loss of appetite"
+    ],
+    "precautions": [
+      "Drink clean water",
+      "Maintain food hygiene",
+      "Complete antibiotics as prescribed",
+      "Wash hands regularly"
+    ],
+    "diet": [
+      "Soft foods",
+      "Rice",
+      "Bananas",
+      "Soup"
+    ],
+    "recovery_tips": [
+      "Rest adequately",
+      "Stay hydrated",
+      "Complete treatment"
+    ],
+    "recommended_specialist": "General Physician",
+    "general_medicines": [
+      "Antibiotics prescribed by a doctor"
+    ]
+  },
+
+  "Hepatitis A": {
+    "description": "A viral infection that causes inflammation of the liver.",
+    "causes": "Hepatitis A virus, usually through contaminated food or water.",
+    "common_symptoms": [
+      "Fatigue",
+      "Nausea",
+      "Jaundice",
+      "Loss of appetite"
+    ],
+    "precautions": [
+      "Maintain hygiene",
+      "Drink safe water",
+      "Avoid alcohol",
+      "Get adequate rest"
+    ],
+    "diet": [
+      "Fresh fruits",
+      "Vegetables",
+      "Low-fat meals",
+      "Plenty of water"
+    ],
+    "recovery_tips": [
+      "Allow time for recovery",
+      "Follow medical advice",
+      "Avoid liver-toxic substances"
+    ],
+    "recommended_specialist": "Hepatologist",
+    "general_medicines": [
+      "Supportive care as advised by a doctor"
+    ]
+  }}
